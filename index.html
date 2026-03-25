@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krishna Priya | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-blur blur-1"></div>
+  <div class="bg-blur blur-2"></div>
+  <div class="grid-overlay"></div>
+
+  <header class="navbar">
+    <div class="logo">KP</div>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#launch">Launch</a></li>
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#connect">Connect</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- LAUNCH -->
+    <section id="launch" class="hero section">
+      <div class="hero-left">
+        <p class="intro-line">Welcome to my digital space</p>
+        
+
+        <h1 class="hero-name">Krishna Priya P S</h1>
+        <h2>CSE AIML Student | Frontend Developer | AI Builder</h2>
+
+        <p class="hero-desc" id="modeText">
+          I build digital experiences that combine creativity, intelligent logic, and real-world problem solving.
+        </p>
+
+        <div class="mode-switch">
+          <button class="mode-btn active" onclick="setMode('creative')">Creative</button>
+          <button class="mode-btn" onclick="setMode('technical')">Technical</button>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#connect" class="btn secondary">Contact Me</a>
+        </div>
+
+        <div class="status-chips">
+          <span>AI Projects</span>
+          <span>Frontend Design</span>
+          
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-visual card">
+          <div class="image-placeholder hero-photo">
+           <img src="images/Launch.jpeg" alt="image">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFILE -->
+    <section id="profile" class="section">
+      <div class="section-heading">
+        <span class="section-tag">01 · Profile</span>
+        <h2>Journey of me</h2>
+        <p>
+          From imagination to implementation — this is my journey as a builder
+        </p>
+      </div>
+
+      <div class="profile-grid">
+        <div class="card profile-text">
+          <h3>Not just learning technology — building with it.</h3>
+          <p>
+             I’m a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at SRM University, Trichy.
+             I build at the intersection of intelligence, design, and real-world application.
+          </p>
+          <p>
+             Whether it’s developing machine learning models, crafting responsive interfaces, or experimenting with embedded systems, I focus on creating solutions that are clear, useful, and impactful.
+          </p>
+       
+        </div>
+
+        <div class="card profile-image-card">
+          <div class="image-placeholder medium">
+            <img src="images/Profile.jpeg" alt="image">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+  <section id="projects" class="section">
+  <div class="section-heading">
+    <span class="section-tag">02 · Projects</span>
+    <h2>Where Ideas Become Real
+</h2>
+    <p>
+      A collection of ideas shaped through code, design, experimentation, and practical problem solving.
+    </p>
+  </div>
+
+  <div class="projects-stack">
+
+    
+    <article class="card project-row reverse">
+      <div class="project-image large">
+        <div class="image-placeholder medium">
+          <img src="images/Agribot.jpeg" alt="image">
+        </div>
+      </div>
+      <div class="project-content">
+        <span class="project-label">Hackathon Project</span>
+        <h3>Robotics-Based Agri Bot</h3>
+        <p>
+          Developed an agriculture-support robot concept for crop monitoring and semi-autonomous movement.
+          Presented during TANCOM Women’s Hackathon.
+        </p>
+        <ul>
+          <li>Focused on smart field automation</li>
+          <li>Integrated obstacle-sensing logic</li>
+          <li>Built as a practical robotics concept</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="card project-row">
+      <div class="project-image large">
+        <div class="image-placeholder medium">
+          <img src="images/Screenshot (96).png" alt="image">
+        </div>
+      </div>
+      <div class="project-content">
+        <span class="project-label">Computer Vision Project</span>
+        <h3>Eye Blink-Controlled Computer Automation</h3>
+        <p>
+          Created a system that uses eye blink detection to trigger computer actions, exploring accessibility and hands-free interaction.
+        </p>
+        <ul>
+          <li>Worked with real-time detection concepts</li>
+          <li>Focused on assistive technology potential</li>
+          <li>Combined computer vision with usability</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="card project-row reverse">
+      <div class="project-image large">
+        <div class="image-placeholder medium">
+          <img src="images/WhatsApp Image 2026-03-25 at 3.48.04 PM.jpeg" alt="image">
+        </div>
+      </div>
+      <div class="project-content">
+        <span class="project-label">Embedded Experiment</span>
+        <h3>Determination of Planck’s Constant using Arduino</h3>
+        <p>
+          Built an Arduino-based experimental setup to calculate Planck’s constant using LED characteristics and measured data.
+        </p>
+        <ul>
+          <li>Worked with plotting and observation</li>
+          <li>Connected physics with electronics</li>
+          <li>Improved debugging and analysis skills</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="card project-row">
+      <div class="project-image large">
+        <div class="image-placeholder medium">
+          <img src="images/Cioth.jpeg" alt="image">
+        </div>
+      </div>
+      <div class="project-content">
+        <span class="project-label">Frontend Project</span>
+        <h3>Clothing Brand Website</h3>
+        <p>
+          Designed a responsive and modern frontend website for a clothing brand with a clean browsing structure and elegant UI flow.
+        </p>
+        <ul>
+          <li>Focused on layout clarity</li>
+          <li>Built product-oriented interface sections</li>
+          <li>Improved design consistency and responsiveness</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="card project-row reverse">
+      <div class="project-image large">
+        <div class="image-placeholder medium">
+          <img src="images/Club.jpeg" alt="image">
+        </div>
+      </div>
+      <div class="project-content">
+        <span class="project-label">Web Development Project</span>
+        <h3>Event &amp; Club Registration Website</h3>
+        <p>
+          Developed a website for event participation and club registrations with organized forms and simple user flow.
+        </p>
+        <ul>
+          <li>Structured form-based interaction</li>
+          <li>Focused on user-friendly navigation</li>
+          <li>Built for digital organization and accessibility</li>
+        </ul>
+      </div>
+    </article>
+
+  </div>
+</section>
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+  <div class="section-heading">
+    <span class="section-tag">03 · Experience</span>
+    <h2>Internships &amp; Certifications</h2>
+    <p>
+      Hands-on learning through internships, technical exposure, and certifications that strengthened how I build and think.
+    </p>
+  </div>
+
+  <div class="experience-stack">
+
+    <article class="card experience-row">
+      <div class="experience-image">
+        <div class="image-placeholder medium">
+          <img src="images/AICTE.jpeg" alt="image">
+        </div>
+      </div>
+      <div class="experience-content">
+        <h3>AI-ML Virtual Intern · Eduskills (AICTE)</h3>
+        <p class="exp-date">July 2025 – September 2025</p>
+        <p>
+          Worked with real-world datasets for prediction and classification tasks while strengthening practical machine learning understanding.
+        </p>
+        <ul>
+          <li>Built and tested ML models using Python and scikit-learn</li>
+          <li>Learned data preprocessing, training flow, and evaluation</li>
+          <li>Explored applied AI through practical guided tasks</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="card experience-row reverse">
+      <div class="experience-image">
+        <div class="image-placeholder medium">
+          <img src="images/Futurik.jpeg" alt="image">
+        </div>
+      </div>
+      <div class="experience-content">
+        <h3>Full-Stack Development Intern · Futurik Technology</h3>
+        <p class="exp-date">Internship Experience</p>
+        <p>
+          Contributed to web application development involving frontend and backend coordination, structured interfaces, and usability-focused implementation.
+        </p>
+        <ul>
+          <li>Worked on frontend and backend integration</li>
+          <li>Supported dynamic web structure and flow</li>
+          <li>Gained exposure to deployment and maintenance concepts</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="card experience-row">
+      <div class="experience-image">
+        <div class="cert-gallery vertical">
+          <div class="image-placeholder cert-box">
+            <img src="images/Deep learning.jpeg" alt="image">
+          </div>
+          <div class="image-placeholder cert-box">
+            <img src="images/Python.jpeg" alt="image">
+          </div>
+        </div>
+      </div>
+      <div class="experience-content">
+        <h3>Certifications</h3>
+        <p>
+          Alongside project work, I have actively strengthened my foundation through focused learning experiences in Python, deep learning, and generative AI.
+        </p>
+        <ul>
+          <li>Deep Learning and Generative AI Workshop Certificate</li>
+          <li>Python Course Certificate – Coursera</li>
+          <li>Continuous learner with strong interest in applied AI and development</li>
+        </ul>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="section-heading">
+        <span class="section-tag">04 · Skills</span>
+        <h2>“From Logic to Life” Stack</h2>
+        <p>
+          A synergy of technical skill and human understanding driving my builds
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="card skills-card">
+          <h3>Programming &amp; Development</h3>
+          <div class="chip-wrap">
+            <span>Python</span>
+            <span>C++</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Flask</span>
+            <span>Java</span>
+            <span>Matlab</span>
+          </div>
+        </div>
+
+        <div class="card skills-card">
+          <h3>Libraries &amp; Tools</h3>
+          <div class="chip-wrap">
+            <span>NumPy</span>
+            <span>Pandas</span>
+            <span>scikit-learn</span>
+            <span>Arduino IDE</span>
+            <span>GitHub</span>
+            <span>VS Code</span>
+          </div>
+        </div>
+
+        <div class="card skills-card">
+          <h3>Core Strengths</h3>
+          <div class="chip-wrap">
+            <span>Problem Solving</span>
+            <span>Frontend Design</span>
+            <span>Machine Learning</span>
+            <span>Adaptability</span>
+            <span>Communication</span>
+            <span>Presentation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONNECT -->
+    <section id="connect" class="section">
+  <div class="section-heading center-heading">
+    <span class="section-tag">05 · Connect</span>
+    <h2>Let’s Build Something Meaningful</h2>
+    <p>
+      I’m open to internships, hackathons, collaborations, and opportunities where creativity, code, and impact come together.
+    </p>
+  </div>
+
+  <div class="card connect-center">
+    <h3>Contact Info</h3>
+    <p><strong>Name:</strong> Krishna Priya P S</p>
+    <p><strong>Email:</strong> krishpspriya@gmail.com</p>
+    <p><strong>Phone:</strong> +91 9994459533</p>
+    <p><strong>Location:</strong> Tamil Nadu, India</p>
+   
+
+    <div class="connect-actions">
+      <a href="mailto:krishpspriya@gmail.com" class="btn primary">Email Me</a>
+      <a href="https://www.linkedin.com/in/krishna-priya-p-s-0a9217321?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="btn secondary">LinkedIn</a>
+    </div>
+  </div>
+</section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <p>Built with curiosity, clarity, and code.</p>
+
+      <div class="footer-socials">
+        
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>© 2026 Krishna Priya P S. All rights reserved.</p>
+      <a href="#launch" class="back-top">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
